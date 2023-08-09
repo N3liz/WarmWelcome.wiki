@@ -4,4 +4,4 @@
 - /warmwelcome fakejoin - sends a fake join message<br>
 - /warmwelcome fakeleave - sends a fake leave message
 
-Tip: you can also use /ww instead of /warmwelcome
+Tip: You can also use /ww instead of /warmwelcome
