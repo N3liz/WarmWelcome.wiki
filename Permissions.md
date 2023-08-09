@@ -1,4 +1,3 @@
-## Permissions
 - warmwelcome.main - Allows someone to run the warmwelcome/ww command
 - warmwelcome.reload - Allows someone to run the reload command
 - warmwelcome.fake - Allows someone to run all fake commands
